@@ -1,0 +1,51 @@
+body{
+   
+    background-color: hsl(234, 47%, 67%);
+    text-align: center;
+    justify-content: center; 
+
+}
+ul{
+     list-style-type: none;
+     text-align: center;
+     padding: 10px;
+     margin: 10px;
+}
+menu-table,th,td{
+    text-align: center;
+    place-items: center;
+    border: 2px solid lch(3.82% 14.68 5.17) ;
+    padding: 10px;
+    align-items: center;
+    margin: 20px auto;
+}
+
+div{
+    justify-content:center;
+    width:15%;
+    margin:50px auto;
+}
+table-heading{
+    text-align:center; 
+    margin-bottom: 100px;
+
+}
+button{
+    background-color: lch(50.19% 71.47 138.23);
+    
+}
+input{
+    background-color: oklab(32.316% 0.04255 -0.16409);
+    }
+textarea{
+    background-color: oklab(32.316% 0.04255 -0.16409);
+}
+caption{
+    font-weight: bold;
+    font-size: 1.2em;
+    text-align: center;
+}
+img{
+    width: 50%;
+    height: 25%;
+}
